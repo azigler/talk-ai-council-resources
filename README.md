@@ -1,82 +1,142 @@
-# talk-ai-council-resources
+<p align="center">
+  <img src="assets/banner-header.png" alt="" width="100%" />
+</p>
 
-If you're reading this, you just walked out of my AI Council 2026
-talk and scanned a QR code on the way to office hours. Glad you
-came. This repo is the post-talk resource pack: slides, the
-long-form rubric, a reading list, and a couple of links back to me
-if you want to keep the conversation going.
+<h1 align="center">5 Lessons from the Classroom for Evaluating Agents</h1>
 
-The thesis line of the talk: *I was a human eval. Then I built AI
-agents and forgot how to be one.* If the talk landed, the rubric
-handout in `handouts/` is the thing to take Monday morning. The
-slides are photographable cheat sheets; the rubric goes deeper on
-each of the five lessons. It's the long version of what I waved at
-on stage.
+<p align="center">
+  <strong>AI Council 2026</strong> &middot; Analytics &amp; Data Science Track &middot; May 13, 2026<br/>
+  <a href="https://aicouncil.com/talks26/5-lessons-from-the-classroom-for-evaluating-agents">aicouncil.com</a> &middot; San Francisco Marriott Marquis &middot; Yerba Buena Ballroom
+</p>
 
-The slides themselves get uploaded to `slides/` after the conference
-PDF export is done. Same with anything else I promise from the
-podium and don't have ready by talk time. If a section reads like a
-placeholder, that's because it is. Check back the week after the
-conference.
+<p align="center">
+  A talk by <strong>Andrew Zigler</strong>
+</p>
 
-## The five lessons
+---
 
-The talk maps five pedagogical frameworks onto eval-design patterns
-for AI agents. Each one is a chapter in `handouts/5-lessons-rubric.md`
-with a "try this Monday" prompt.
+Hey. You scanned the QR. Glad you came.
 
-1. **Backward design.** Eval-first architecture. Define what
-   "correct" looks like before you build the agent that's supposed
-   to be correct.
-2. **Formative assessment.** Eval continuously, not at the end.
-   Treat the eval as the steering wheel, not the brake pad.
-3. **Rubric design.** Multi-dimensional scoring. Pass/fail destroys
-   information; rubrics route signal to where it can drive change.
-4. **Error analysis.** Failure-mode classification. Same wrong
-   answer, different root causes, different interventions.
-5. **Differentiated feedback.** Three signal channels: the agent,
-   the user, the knowledge base. Most teams instrument one.
+This is the appendix to my AI Council talk. The slides, the paper that backs the methodology, where to find me online, the toolchain the talk leans on, and the academic research behind every one of the five lessons. Help yourself &mdash; pull whatever's useful and ignore the rest.
 
-The connecting principle is **back pressure**. Every framework
-above is a way to capture signal from problems and route it to
-where it can drive change. Self-correcting systems, not
-self-reporting ones.
+If you want the TL;DR before going deeper: the talk maps five teaching practices onto eval-design patterns for AI agents. The connecting principle is **back pressure** &mdash; every framework is a way to capture signal from problems and route it to where it can actually drive change. Self-correcting systems, not self-reporting ones.
 
-## What's in here
+---
 
-| Path | What you'll find |
+## 🎯 The five lessons
+
+<table>
+<tr><td width="200" valign="top"><strong>Backward design</strong></td><td>Build the holdout set <em>first</em>. Then grade the synthetic against it. Prevents overfitting, simulates production, gives you independent evaluation. The validation step gets designed before the model.</td></tr>
+<tr><td valign="top"><strong>Rubric design</strong></td><td>Pass-fail criteria, composed into meaning by <em>combination</em>. Not multi-axis subjective scoring &mdash; combinations of binary criteria reveal the actual shape of failure. <code>CLAUDE.md</code> is the agent's syllabus; the rubric is what makes the syllabus assessable.</td></tr>
+<tr><td valign="top"><strong>Formative assessment</strong></td><td>Tail the bead's <code>Notes</code> field while the agent works. Intervene mid-process, not at the end. The substrate is what makes the intervention possible.</td></tr>
+<tr><td valign="top"><strong>Error analysis</strong></td><td>Walk a real failure backward. Investigation over judgment. The category of <em>why</em> is the eval insight &mdash; not the symptom, the cause.</td></tr>
+<tr><td valign="top"><strong>Differentiated feedback</strong></td><td>Match the <em>type</em> of feedback to the receiver's readiness. Confident agents get sharp corrections. Uncertain ones need scaffolded guidance. New tools need descriptive observation. One signal type doesn't fit every receiver.</td></tr>
+</table>
+
+> **Back pressure** is the connecting principle. Every framework above is a mechanism for capturing signal from problems and routing it where it can drive change.
+
+---
+
+## 📄 The talk
+
+- **Slides (PDF)** &mdash; <code>&lt;OWNER: paste URL once uploaded&gt;</code>
+- **YouTube recording** &mdash; <code>&lt;OWNER: paste URL when AI Council publishes&gt;</code>
+- **AI Council talk page** &mdash; [aicouncil.com](https://aicouncil.com/talks26/5-lessons-from-the-classroom-for-evaluating-agents)
+
+## 📑 The research paper
+
+The methodology in this talk is formalized in a peer-reviewed paper at **VibeX 2026** (co-located with EASE 2026, Glasgow).
+
+- **Mise en Place for Agentic Coding** &mdash; the paper. arXiv preprint dropping summer 2026: <code>&lt;OWNER: paste arXiv URL when live&gt;</code>
+- **Zenodo artifact bundle** &mdash; [10.5281/zenodo.19868258](https://doi.org/10.5281/zenodo.19868258)
+- **The CFP repo behind the paper** &mdash; [`github.com/azigler/cfp-mise`](https://github.com/azigler/cfp-mise) (the harness that became the paper)
+
+---
+
+## 👋 Find me
+
+- **LinkedIn** &mdash; <code>&lt;OWNER: paste URL&gt;</code>
+- **LinearB** (where I work) &mdash; <code>&lt;OWNER: paste URL&gt;</code>
+- **GitHub** &mdash; [`azigler`](https://github.com/azigler)
+
+## 🎙️ Dev Interrupted
+
+The weekly podcast and Substack on AI-native development and agentic orchestration. If the talk's voice landed for you, you'll get more of it here.
+
+- **Substack** &mdash; <code>&lt;OWNER: paste URL&gt;</code>
+- **Apple Podcasts** &mdash; <code>&lt;OWNER: paste URL&gt;</code>
+- **Spotify** &mdash; <code>&lt;OWNER: paste URL&gt;</code>
+- **LinkedIn page** &mdash; <code>&lt;OWNER: paste URL&gt;</code>
+
+---
+
+## 🧰 The agentic toolchain
+
+The methodology rests on a small set of well-named primitives. Read these and you'll have the vocabulary for everything in the talk.
+
+- **Steve Yegge &mdash; *Welcome to Gas Town*** &mdash; The foundational case for bead-typed task tracking as the substrate for agent work. <code>&lt;OWNER: paste URL&gt;</code>
+- **Beads** (Steve Yegge's original) &mdash; The repo that started it. <code>&lt;OWNER: paste URL&gt;</code>
+- **`beads_rust`** by Jeffrey Emanuel &mdash; The Rust implementation that powers the orchestrator pattern referenced throughout the talk. <code>&lt;OWNER: paste URL&gt;</code>
+- **`beads_viewer`** by Jeffrey Emanuel &mdash; The graph-aware triage companion. <code>&lt;OWNER: paste URL&gt;</code>
+- **Goose** by Block &mdash; The open-source AI agent that anchored the No Keyboards Allowed hackathon. <code>&lt;OWNER: paste URL&gt;</code>
+- **CodeTV** &mdash; The community where the hackathon was hosted. <code>&lt;OWNER: paste URL&gt;</code>
+
+---
+
+## 🏆 The three hackathons
+
+The talk's case studies are real. These are the events I'm referencing on stage.
+
+<table>
+<tr><td width="280" valign="top">
+  <strong>America's Next Top Modeler</strong><br/>
+  <em>Theory Ventures, November 2025</em><br/>
+  <small>The wake-up moment. Top 20 of ~100 teams; the run where I learned "examples beat rules."</small>
+</td><td valign="top">
+  &middot; <a href="https://theoryventures.com">Theory Ventures</a><br/>
+  &middot; Luma event: <code>&lt;OWNER: paste URL&gt;</code><br/>
+  &middot; My artifact repo: <a href="https://github.com/azigler/coding-jams/tree/main/theory-ventures/antm-hackathon"><code>azigler/coding-jams</code></a>
+</td></tr>
+<tr><td valign="top">
+  <strong>No Keyboards Allowed</strong><br/>
+  <em>Goose &amp; CodeTV, late 2025</em><br/>
+  <small>The voice-only hackathon. Pure agent orchestration; no fallback to typing.</small>
+</td><td valign="top">
+  &middot; Luma event: <code>&lt;OWNER: paste URL&gt;</code>
+</td></tr>
+<tr><td valign="top">
+  <strong>The Atlantic / Infactory / Hacks &amp; Hackers</strong><br/>
+  <em>The Atlantic, January 2026</em><br/>
+  <small>First place. Four parallel agents, sixty-four beads, one-hundred-and-eighty-four minutes of execution. The validation case study in the talk.</small>
+</td><td valign="top">
+  &middot; Luma event: <code>&lt;OWNER: paste URL&gt;</code>
+</td></tr>
+</table>
+
+---
+
+## 📚 The classroom research behind each lesson
+
+The five definitions aren't made up. Here are the receipts.
+
+| Lesson | Source |
 |---|---|
-| [`slides/`](./slides) | The PDF export of the talk deck (uploaded post-event) |
-| [`handouts/5-lessons-rubric.md`](./handouts/5-lessons-rubric.md) | The long-form companion to each of the five lessons |
-| [`reading/`](./reading) | A curated reading list. The books, papers, and posts the talk leans on |
-| [`links/`](./links) | Where to find me online, plus a few of my other surfaces |
+| **Backward design** | Wiggins &amp; McTighe, *Understanding by Design*. Read chapter one if you read nothing else. |
+| **Rubric design** | [Sheridan Center at Brown &mdash; Designing Grading Rubrics](https://sheridan.brown.edu/resources/course-design/feedback-student-learning/grading-criteria-rubrics/designing-grading) &middot; [InsideHigherEd &mdash; The Syllabus as Instructional Tool](https://www.insidehighered.com/blogs/gradhacker/syllabus-week) |
+| **Formative assessment** | The broader tradition &mdash; Black &amp; Wiliam's *Inside the Black Box* is the canonical reference. <code>&lt;OWNER: paste URL or leave as-is&gt;</code> |
+| **Error analysis** | [Edutopia &mdash; Teaching Error Analysis in Math Classes](https://www.edutopia.org/article/teaching-error-analysis-math-classes/) |
+| **Differentiated feedback** | [AMISA &mdash; Feedback Differentiation: How Do They Connect?](https://www.amisa.us/post/feedback-differentiation-how-do-they-connect) |
 
-## About the speaker
-
-Andrew Zigler is a GTM Engineer at LinearB, host of *Dev
-Interrupted* (the podcast and Substack), and a former classroom
-teacher who trained in Japan before pivoting into engineering. His
-paper *Mise en Place for Agentic Coding* shipped at VibeX 2026 and
-informs much of the methodology in this talk. He builds AI agents
-in his sleep, wins hackathons in his spare time, and treats every
-eval system like a lesson plan that has to teach without him in the
-room.
-
-## Find me
-
-- LinkedIn: `<OWNER: paste URL>`
-- *Dev Interrupted* (podcast + Substack): `<OWNER: paste URL>`
-- GitHub: [`azigler`](https://github.com/azigler)
-- Personal site: `<OWNER: paste URL>`
-- Slides for this talk: `<OWNER: paste URL post-event>`
-
-If you want to grab a follow-up coffee, the office hours room next
-to the track is the right place. If we missed each other, LinkedIn
-is the second-best.
+---
 
 ## License + attribution
 
-This repo is published under [CC-BY-4.0](./LICENSE). Reuse the
-rubric, quote the framework, remix the language. Just leave the
-attribution in place so other people can find their way back to
-the source. If you build something with this material, let me know.
+This repo is published under [CC-BY-4.0](./LICENSE). Reuse the rubric, quote the framework, remix the language. Leave the attribution so other people can find their way back to the source. If you build something with this material, I want to hear about it &mdash; LinkedIn's the place.
+
+<p align="center">
+  <img src="assets/banner-footer.jpg" alt="" width="100%" />
+</p>
+
+<p align="center">
+  <sub>Threaded together by <strong>Andrew Zigler</strong> &middot; May 2026 &middot; The beads carry the meaning.</sub>
+</p>
