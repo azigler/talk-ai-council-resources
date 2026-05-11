@@ -13,60 +13,43 @@
 
 ## 📄 The talk
 
-- **Slides (PDF)** &mdash; <code>&lt;OWNER: paste URL once uploaded&gt;</code>
-- **YouTube recording** &mdash; <code>&lt;OWNER: paste URL when AI Council publishes&gt;</code>
-- **AI Council talk page** &mdash; [aicouncil.com](https://aicouncil.com/talks26/5-lessons-from-the-classroom-for-evaluating-agents)
+- **Slides** &mdash; [Google Slides deck](https://docs.google.com/presentation/d/1TpqV8_GUKrtilfl7513p2PxocPcZon9Jc3leGjVSUYw/edit?usp=sharing)
 
 ## 📑 The research paper
 
-- **Mise en Place for Agentic Coding** &mdash; peer-reviewed at VibeX 2026 (co-located with EASE 2026, Glasgow). arXiv preprint summer 2026: <code>&lt;OWNER: paste arXiv URL when live&gt;</code>
+- **Mise en Place for Agentic Coding** &mdash; peer-reviewed at VibeX 2026 (co-located with EASE 2026, Glasgow). Preprint: [arxiv.org/abs/2605.05400](https://arxiv.org/abs/2605.05400)
 - **Zenodo artifact bundle** &mdash; [10.5281/zenodo.19868258](https://doi.org/10.5281/zenodo.19868258)
 - **CFP repo behind the paper** &mdash; [`github.com/azigler/cfp-mise`](https://github.com/azigler/cfp-mise)
 
 ## 👋 Find Andrew
 
-- **LinkedIn** &mdash; <code>&lt;OWNER: paste URL&gt;</code>
-- **LinearB** &mdash; <code>&lt;OWNER: paste URL&gt;</code>
+- **LinkedIn** &mdash; [linkedin.com/in/andrewzigler](https://www.linkedin.com/in/andrewzigler/)
+- **LinearB** &mdash; [linearb.io](https://linearb.io/)
 - **GitHub** &mdash; [`azigler`](https://github.com/azigler)
 
 ## 🎙️ Dev Interrupted
 
-- **Substack** &mdash; <code>&lt;OWNER: paste URL&gt;</code>
-- **Apple Podcasts** &mdash; <code>&lt;OWNER: paste URL&gt;</code>
-- **Spotify** &mdash; <code>&lt;OWNER: paste URL&gt;</code>
-- **LinkedIn page** &mdash; <code>&lt;OWNER: paste URL&gt;</code>
+- **Substack** &mdash; [devinterrupted.substack.com](https://devinterrupted.substack.com/)
+- **Apple Podcasts** &mdash; [podcasts.apple.com](https://podcasts.apple.com/us/podcast/dev-interrupted/id1537003676)
+- **Spotify** &mdash; [open.spotify.com](https://open.spotify.com/show/7icMkauSvLflWCpQrfafIv)
+- **YouTube** &mdash; [@DevInterrupted](https://www.youtube.com/channel/UCP37Olcw_x_-4FBGdQlcYIw)
+- **LinkedIn newsletter** &mdash; [Dev Interrupted](https://www.linkedin.com/newsletters/dev-interrupted-7270181325834207232/)
 
 ## 🧰 The agentic toolchain
 
-- **Steve Yegge &mdash; *Welcome to Gas Town*** &mdash; <code>&lt;OWNER: paste URL&gt;</code>
-- **Beads** (Steve Yegge's original) &mdash; <code>&lt;OWNER: paste URL&gt;</code>
-- **`beads_rust`** by Jeffrey Emanuel &mdash; <code>&lt;OWNER: paste URL&gt;</code>
-- **`beads_viewer`** by Jeffrey Emanuel &mdash; <code>&lt;OWNER: paste URL&gt;</code>
-- **Goose** by Block &mdash; <code>&lt;OWNER: paste URL&gt;</code>
-- **CodeTV** &mdash; <code>&lt;OWNER: paste URL&gt;</code>
+- **Steve Yegge &mdash; *Welcome to Gas Town*** &mdash; [the post](https://steve-yegge.medium.com/welcome-to-gas-town-4f25ee16dd04)
+- **Beads** (Steve Yegge's original) &mdash; [`gastownhall/beads`](https://github.com/gastownhall/beads)
+- **`beads_rust`** by Jeffrey Emanuel &mdash; [`Dicklesworthstone/beads_rust`](https://github.com/Dicklesworthstone/beads_rust)
+- **`beads_viewer`** by Jeffrey Emanuel &mdash; [`Dicklesworthstone/beads_viewer`](https://github.com/Dicklesworthstone/beads_viewer)
 
 ## 🏆 The three hackathons
 
 | Event | Host | Links |
 |---|---|---|
-| **America's Next Top Modeler** | Theory Ventures, Nov 2025 | [Theory Ventures](https://theoryventures.com) &middot; Luma: <code>&lt;OWNER&gt;</code> &middot; Artifact: [`azigler/coding-jams`](https://github.com/azigler/coding-jams/tree/main/theory-ventures/antm-hackathon) |
-| **No Keyboards Allowed** | Goose &amp; CodeTV | Luma: <code>&lt;OWNER&gt;</code> |
-| **The Atlantic / Infactory / Hacks &amp; Hackers** | The Atlantic, Jan 2026 | Luma: <code>&lt;OWNER&gt;</code> |
-
-## 📚 The classroom research behind each lesson
-
-| Lesson | Source |
-|---|---|
-| **Backward design** | Wiggins &amp; McTighe, *Understanding by Design* |
-| **Rubric design** | [Sheridan Center at Brown &mdash; Designing Grading Rubrics](https://sheridan.brown.edu/resources/course-design/feedback-student-learning/grading-criteria-rubrics/designing-grading) &middot; [InsideHigherEd &mdash; The Syllabus as Instructional Tool](https://www.insidehighered.com/blogs/gradhacker/syllabus-week) |
-| **Formative assessment** | Black &amp; Wiliam, *Inside the Black Box* &mdash; <code>&lt;OWNER&gt;</code> |
-| **Error analysis** | [Edutopia &mdash; Teaching Error Analysis in Math Classes](https://www.edutopia.org/article/teaching-error-analysis-math-classes/) |
-| **Differentiated feedback** | [AMISA &mdash; Feedback Differentiation: How Do They Connect?](https://www.amisa.us/post/feedback-differentiation-how-do-they-connect) |
+| **America's Next Top Modeler** | Theory Ventures, Nov 2025 | [Luma](https://luma.com/7vg7u3mf?tk=x4Gdem) &middot; artifact: [`azigler/coding-jams`](https://github.com/azigler/coding-jams/tree/main/theory-ventures/antm-hackathon) |
+| **No Keyboards Allowed** | Goose &amp; CodeTV, Aug 2025 | [YouTube recap](https://www.youtube.com/watch?v=4CxvZwaS2z0) &middot; artifact: [`azigler/unconventional-interfaces`](https://github.com/azigler/unconventional-interfaces) |
+| **The Atlantic / Infactory / Hacks &amp; Hackers** | The Atlantic, Jan 2026 | [Luma](https://luma.com/hh-future-ai-news-theatlantic-infactory?tk=1ZD0cT) &middot; artifact: [`azigler/hackathon-infactory`](https://github.com/azigler/hackathon-infactory) |
 
 ## License
 
 [CC-BY-4.0](./LICENSE) &mdash; reuse, quote, remix.
-
-<p align="center">
-  <img src="assets/banner-footer.png" alt="" width="100%" />
-</p>
