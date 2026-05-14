@@ -41,6 +41,7 @@
 - **Beads** (Steve Yegge's original) &mdash; [`gastownhall/beads`](https://github.com/gastownhall/beads)
 - **`beads_rust`** by Jeffrey Emanuel &mdash; [`Dicklesworthstone/beads_rust`](https://github.com/Dicklesworthstone/beads_rust)
 - **`beads_viewer`** by Jeffrey Emanuel &mdash; [`Dicklesworthstone/beads_viewer`](https://github.com/Dicklesworthstone/beads_viewer)
+- **Andrew's `/beads` skill** (Claude Code agent harness, with reference docs) &mdash; [`azigler/dotfiles` → `agents/skills/beads`](https://github.com/azigler/dotfiles/tree/main/agents/skills/beads)
 
 ## 🏆 The three hackathons
 
